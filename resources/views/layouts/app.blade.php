@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" id="htmlRoot" data-bs-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -37,6 +37,14 @@
                         <a class="nav-link" href="{{ route('blog') }}">Blog</a>
                     </li>
                 </ul>
+                {{-- Tombol Dark Mode Toggle --}}
+                <button id="darkModeToggle" class="btn btn-sm btn-outline-secondary ms-3" title="Toggle Dark Mode">
+                    🌙
+                </button>
+
+            </div>
+        </div>
+    </nav>
             </div>
         </div>
     </nav>
